@@ -1,7 +1,7 @@
 #!/bin/bash
 set -e
-cd /home/dharani/springlens/springlens/eval
-source .venv/bin/activate
+cd "$(dirname "$0")"
+source ../.venv/bin/activate
 
 # Ensure GOOGLE_API_KEY is set in environment before running
 if [ -z "$GOOGLE_API_KEY" ]; then
