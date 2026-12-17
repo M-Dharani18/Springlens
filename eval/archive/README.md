@@ -8,7 +8,6 @@ This was the first full run through the backend `/api/test/explain` endpoint, wi
 It produced `final/experimental_results.json`.
 The final RealWorld pipeline still reuses that file's `sources_retrieved` lists, which are the files retrieved per question and condition.
 Its answers and entity-coverage values were replaced by the Gemini runs in `final/`.
-`experimental_results_v1_baseline.json` and `experimental_results_PREFIX_partial_backup.json` are earlier and partial versions of that run.
 
 ## superseded_scripts/
 These scripts were replaced by the scripts in `final/`:
