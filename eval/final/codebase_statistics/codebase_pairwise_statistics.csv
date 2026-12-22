@@ -1,0 +1,36 @@
+codebase,metric,comparison,condition_A,condition_B,mean_A,mean_B,delta_percent,wilcoxon_w,wilcoxon_p,ttest_t,ttest_p,cohens_d,significance,n_pairs,n_non_tied,wilcoxon_p_holm_all_five,holm_significant_0_05
+PetClinic,primary_faithfulness,SpringLens Full (C4) vs Baseline (C1),C4,C1,0.993,0.9385,5.45,5.0,0.02148,2.348,0.02592,0.429,* (p < 0.05),30,10,0.10741,False
+PetClinic,primary_faithfulness,Token + Hybrid (C2) vs Baseline (C1) [Hybrid Effect],C2,C1,0.9634,0.9385,2.49,33.0,0.38221,0.981,0.3348,0.179,ns (p >= 0.05),30,13,0.76441,False
+PetClinic,primary_faithfulness,AST + Dense (C3) vs Baseline (C1) [AST Effect],C3,C1,0.9628,0.9385,2.43,26.0,0.53349,0.904,0.37337,0.165,ns (p >= 0.05),30,11,0.76441,False
+PetClinic,primary_faithfulness,AST + Hybrid (C4) vs Token + Hybrid (C2) [AST Effect on Hybrid],C4,C2,0.993,0.9634,2.96,3.5,0.0754,2.014,0.05339,0.368,ns (p >= 0.05),30,7,0.30161,False
+PetClinic,primary_faithfulness,AST + Hybrid (C4) vs AST + Dense (C3) [Hybrid Effect on AST],C4,C3,0.993,0.9628,3.02,4.5,0.10706,1.617,0.11678,0.295,ns (p >= 0.05),30,7,0.32117,False
+RealWorld,primary_faithfulness,SpringLens Full (C4) vs Baseline (C1),C4,C1,1.0,0.975,2.5,0.0,0.31731,1.0,0.32988,0.224,ns (p >= 0.05),20,1,1.0,False
+RealWorld,primary_faithfulness,Token + Hybrid (C2) vs Baseline (C1) [Hybrid Effect],C2,C1,0.97,0.975,-0.5,0.0,0.31731,-1.0,0.32988,-0.224,ns (p >= 0.05),20,1,1.0,False
+RealWorld,primary_faithfulness,AST + Dense (C3) vs Baseline (C1) [AST Effect],C3,C1,0.995,0.975,2.0,0.0,0.31731,1.0,0.32988,0.224,ns (p >= 0.05),20,1,1.0,False
+RealWorld,primary_faithfulness,AST + Hybrid (C4) vs Token + Hybrid (C2) [AST Effect on Hybrid],C4,C2,1.0,0.97,3.0,0.0,0.31731,1.0,0.32988,0.224,ns (p >= 0.05),20,1,1.0,False
+RealWorld,primary_faithfulness,AST + Hybrid (C4) vs AST + Dense (C3) [Hybrid Effect on AST],C4,C3,1.0,0.995,0.5,0.0,0.31731,1.0,0.32988,0.224,ns (p >= 0.05),20,1,1.0,False
+PetClinic,strong_judge_faithfulness,SpringLens Full (C4) vs Baseline (C1),C4,C1,0.99,0.9833,0.67,7.0,0.22823,0.611,0.54614,0.112,ns (p >= 0.05),30,7,0.91292,False
+PetClinic,strong_judge_faithfulness,Token + Hybrid (C2) vs Baseline (C1) [Hybrid Effect],C2,C1,0.9967,0.9833,1.33,0.0,0.02314,2.504,0.01815,0.457,* (p < 0.05),30,6,0.1157,False
+PetClinic,strong_judge_faithfulness,AST + Dense (C3) vs Baseline (C1) [AST Effect],C3,C1,0.9883,0.9833,0.5,21.0,0.50087,0.571,0.57251,0.104,ns (p >= 0.05),30,10,1.0,False
+PetClinic,strong_judge_faithfulness,AST + Hybrid (C4) vs Token + Hybrid (C2) [AST Effect on Hybrid],C4,C2,0.99,0.9967,-0.67,1.0,0.65472,-0.779,0.44211,-0.142,ns (p >= 0.05),30,2,1.0,False
+PetClinic,strong_judge_faithfulness,AST + Hybrid (C4) vs AST + Dense (C3) [Hybrid Effect on AST],C4,C3,0.99,0.9883,0.17,5.0,0.49221,0.141,0.88923,0.026,ns (p >= 0.05),30,5,1.0,False
+RealWorld,strong_judge_faithfulness,SpringLens Full (C4) vs Baseline (C1),C4,C1,0.9975,0.988,0.95,3.0,0.46145,0.909,0.37468,0.203,ns (p >= 0.05),20,4,0.9229,False
+RealWorld,strong_judge_faithfulness,Token + Hybrid (C2) vs Baseline (C1) [Hybrid Effect],C2,C1,0.9675,0.988,-2.05,3.0,0.2228,-1.297,0.21008,-0.29,ns (p >= 0.05),20,5,0.78986,False
+RealWorld,strong_judge_faithfulness,AST + Dense (C3) vs Baseline (C1) [AST Effect],C3,C1,0.995,0.988,0.7,0.0,0.10247,1.377,0.18452,0.308,ns (p >= 0.05),20,3,0.51235,False
+RealWorld,strong_judge_faithfulness,AST + Hybrid (C4) vs Token + Hybrid (C2) [AST Effect on Hybrid],C4,C2,0.9975,0.9675,3.0,1.5,0.19747,1.177,0.25385,0.263,ns (p >= 0.05),20,4,0.78986,False
+RealWorld,strong_judge_faithfulness,AST + Hybrid (C4) vs AST + Dense (C3) [Hybrid Effect on AST],C4,C3,0.9975,0.995,0.25,1.0,0.65472,0.438,0.66626,0.098,ns (p >= 0.05),20,2,0.9229,False
+PetClinic,entity_coverage,SpringLens Full (C4) vs Baseline (C1),C4,C1,0.4444,0.434,1.04,72.5,0.84959,0.208,0.83657,0.038,ns (p >= 0.05),30,17,1.0,False
+PetClinic,entity_coverage,Token + Hybrid (C2) vs Baseline (C1) [Hybrid Effect],C2,C1,0.5412,0.434,10.71,39.0,0.04232,2.206,0.03545,0.403,* (p < 0.05),30,18,0.21158,False
+PetClinic,entity_coverage,AST + Dense (C3) vs Baseline (C1) [AST Effect],C3,C1,0.4778,0.434,4.37,111.5,0.42,0.769,0.44783,0.14,ns (p >= 0.05),30,23,1.0,False
+PetClinic,entity_coverage,AST + Hybrid (C4) vs Token + Hybrid (C2) [AST Effect on Hybrid],C4,C2,0.4444,0.5412,-9.67,42.0,0.1021,-1.794,0.08331,-0.327,ns (p >= 0.05),30,17,0.40839,False
+PetClinic,entity_coverage,AST + Hybrid (C4) vs AST + Dense (C3) [Hybrid Effect on AST],C4,C3,0.4444,0.4778,-3.33,71.5,0.54139,-0.75,0.45914,-0.137,ns (p >= 0.05),30,18,1.0,False
+RealWorld,entity_coverage,SpringLens Full (C4) vs Baseline (C1),C4,C1,0.6402,0.5881,5.21,19.0,0.38503,1.181,0.25216,0.264,ns (p >= 0.05),20,10,1.0,False
+RealWorld,entity_coverage,Token + Hybrid (C2) vs Baseline (C1) [Hybrid Effect],C2,C1,0.5624,0.5881,-2.57,16.0,0.77943,-0.545,0.59182,-0.122,ns (p >= 0.05),20,8,1.0,False
+RealWorld,entity_coverage,AST + Dense (C3) vs Baseline (C1) [AST Effect],C3,C1,0.5524,0.5881,-3.57,27.5,0.62294,-0.641,0.52887,-0.143,ns (p >= 0.05),20,11,1.0,False
+RealWorld,entity_coverage,AST + Hybrid (C4) vs Token + Hybrid (C2) [AST Effect on Hybrid],C4,C2,0.6402,0.5624,7.79,10.5,0.15441,1.462,0.16016,0.327,ns (p >= 0.05),20,9,0.61763,False
+RealWorld,entity_coverage,AST + Hybrid (C4) vs AST + Dense (C3) [Hybrid Effect on AST],C4,C3,0.6402,0.5524,8.79,9.0,0.10974,1.713,0.10302,0.383,ns (p >= 0.05),20,9,0.54872,False
+PetClinic,context_entity_recall,SpringLens Full (C4) vs Baseline (C1),C4,C1,0.4158,0.4387,-2.29,120.5,0.84544,-0.362,0.72029,-0.066,ns (p >= 0.05),30,22,1.0,False
+PetClinic,context_entity_recall,Token + Hybrid (C2) vs Baseline (C1) [Hybrid Effect],C2,C1,0.5597,0.4387,12.11,37.5,0.0646,1.926,0.0639,0.352,ns (p >= 0.05),30,17,0.25841,False
+PetClinic,context_entity_recall,AST + Dense (C3) vs Baseline (C1) [AST Effect],C3,C1,0.455,0.4387,1.64,140.0,0.77479,0.205,0.83927,0.037,ns (p >= 0.05),30,24,1.0,False
+PetClinic,context_entity_recall,AST + Hybrid (C4) vs Token + Hybrid (C2) [AST Effect on Hybrid],C4,C2,0.4158,0.5597,-14.39,33.5,0.02335,-2.347,0.02599,-0.428,* (p < 0.05),30,18,0.11677,False
+PetClinic,context_entity_recall,AST + Hybrid (C4) vs AST + Dense (C3) [Hybrid Effect on AST],C4,C3,0.4158,0.455,-3.92,73.5,0.60034,-0.82,0.41913,-0.15,ns (p >= 0.05),30,18,1.0,False

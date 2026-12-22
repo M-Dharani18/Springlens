@@ -1,0 +1,86 @@
+{
+  "created_utc": "2026-12-22T06:27:33.992901+00:00",
+  "description": "Canonical PetClinic scored inputs reconstructed from existing final primary CSV; verified against final secondary CSV. This is not the original generation log.",
+  "source_files_sha256": {
+    "benchmark_petclinic.json": "7650cc8f5574a3ba01411529457e5d53ab1ff33b4c340c0df4581b61186633cf",
+    "ragas_raw_subset.json": "94777f8f6d35b92a059f073261147da5523d280733b0f656e0a034a1b0e2edfd",
+    "ragas_faithfulness_results.csv": "92489203bfdc163a2d038faee7187a526c7d5fcd94ef3ffb523d9d6b1ce819d8",
+    "ragas_faithfulness_strong_judge_results.csv": "ca8acc4c6836c91269fd41a0f62163f2505c87f4a2928a6e7ec532f78df02816",
+    "entity_coverage_gemini.csv": "0896c25ed5186465037c541b3b17dece2791287ef1b7b504b661dc52635567ca"
+  },
+  "canonical_file_sha256": "bbde52c00a55241ed2ee0588d9cb771699b6e1867950363e45375c25af891097",
+  "canonical_records": 120,
+  "primary_secondary_input_agreement": 200,
+  "primary_score_copy_agreement": 200,
+  "petclinic_raw_context_agreement": 120,
+  "petclinic_question_agreement": 120,
+  "petclinic_original_answer_entity_coverage_agreement": 120,
+  "petclinic_raw_answer_agreement": 104,
+  "raw_answer_differences": [
+    {
+      "id": "PETCLINIC_Q01",
+      "condition": "C1"
+    },
+    {
+      "id": "PETCLINIC_Q01",
+      "condition": "C2"
+    },
+    {
+      "id": "PETCLINIC_Q01",
+      "condition": "C3"
+    },
+    {
+      "id": "PETCLINIC_Q01",
+      "condition": "C4"
+    },
+    {
+      "id": "PETCLINIC_Q09",
+      "condition": "C1"
+    },
+    {
+      "id": "PETCLINIC_Q09",
+      "condition": "C2"
+    },
+    {
+      "id": "PETCLINIC_Q09",
+      "condition": "C3"
+    },
+    {
+      "id": "PETCLINIC_Q09",
+      "condition": "C4"
+    },
+    {
+      "id": "PETCLINIC_Q17",
+      "condition": "C1"
+    },
+    {
+      "id": "PETCLINIC_Q17",
+      "condition": "C2"
+    },
+    {
+      "id": "PETCLINIC_Q17",
+      "condition": "C3"
+    },
+    {
+      "id": "PETCLINIC_Q17",
+      "condition": "C4"
+    },
+    {
+      "id": "PETCLINIC_Q25",
+      "condition": "C1"
+    },
+    {
+      "id": "PETCLINIC_Q25",
+      "condition": "C2"
+    },
+    {
+      "id": "PETCLINIC_Q25",
+      "condition": "C3"
+    },
+    {
+      "id": "PETCLINIC_Q25",
+      "condition": "C4"
+    }
+  ],
+  "limitation": "The saved records agree, but actual LLM prompt execution and the reason/timing of raw answer changes are not independently verified. No experiment was rerun; no score was replaced."
+}
